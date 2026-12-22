@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/govindphutane/dsa-questions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/govindphutane/dsa-questions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/govindphutane/dsa-questions/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/govindphutane/dsa-questions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/govindphutane/dsa-questions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/govindphutane/dsa-questions/tree/master/0283-move-zeroes) |
@@ -30,4 +31,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0136-single-number](https://github.com/govindphutane/dsa-questions/tree/master/0136-single-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/govindphutane/dsa-questions/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/govindphutane/dsa-questions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
