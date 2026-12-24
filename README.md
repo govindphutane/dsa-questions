@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/govindphutane/dsa-questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/govindphutane/dsa-questions/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/govindphutane/dsa-questions/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/govindphutane/dsa-questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/govindphutane/dsa-questions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/govindphutane/dsa-questions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/govindphutane/dsa-questions/tree/master/0485-max-consecutive-ones) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/govindphutane/dsa-questions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/govindphutane/dsa-questions/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,8 +37,21 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/govindphutane/dsa-questions/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/govindphutane/dsa-questions/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/govindphutane/dsa-questions/tree/master/0053-maximum-subarray) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/govindphutane/dsa-questions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/govindphutane/dsa-questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/govindphutane/dsa-questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
